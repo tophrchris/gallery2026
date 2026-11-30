@@ -1034,6 +1034,10 @@
       "sha256": "7716f79bb60ea33a27b9dc399a6bfc6238a904f2462c6e532edda73b633f06e6",
       "bytes": 133529
     },
+    "gallery/images/77432e3fc454169550912ec5e0990dccc29ad1a7e9f5973b3325d8b69f35fa64/ngc1999-cosmic-keyhole-3h40m-hero-d953bdda78.jpg": {
+      "sha256": "77432e3fc454169550912ec5e0990dccc29ad1a7e9f5973b3325d8b69f35fa64",
+      "bytes": 500138
+    },
     "gallery/images/7798ae1f5328047a879fd97705b74f3bb128f43460951486580fc69fcddee45a/ic434-horsehead-nebula-3h15m-second-draft-49a0b53762.jpg": {
       "sha256": "7798ae1f5328047a879fd97705b74f3bb128f43460951486580fc69fcddee45a",
       "bytes": 203526
@@ -1557,6 +1561,10 @@
     "gallery/images/bab3385a07ad78accd24c6489586e62588c392e5d3c67265d17395c9d94ff141/m90-m89-20-mins-detail-m90-bb75289656.jpg": {
       "sha256": "bab3385a07ad78accd24c6489586e62588c392e5d3c67265d17395c9d94ff141",
       "bytes": 19213
+    },
+    "gallery/images/badb138845c9e7d907ae25ef519c745a0ec33296eefa0a45ea8061ab3730b308/ngc1999-cosmic-keyhole-3h40m-09be50b2c9.jpg": {
+      "sha256": "badb138845c9e7d907ae25ef519c745a0ec33296eefa0a45ea8061ab3730b308",
+      "bytes": 173325
     },
     "gallery/images/bb433a48d8f0760703d7a482dc6927b22a56daa439000d9142a6056104ab08c1/ngc7000-ic5070-ic1318-north-america-nebula-pelican-nebula-butterfly-nebu-1f8d3c7a3a.jpg": {
       "sha256": "bb433a48d8f0760703d7a482dc6927b22a56daa439000d9142a6056104ab08c1",
