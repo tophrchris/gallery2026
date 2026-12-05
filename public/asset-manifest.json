@@ -134,6 +134,10 @@
       "sha256": "0f171c0ddd0eac616a49465ad835abdcea72d292d682c51aa293166dd2b27291",
       "bytes": 140194
     },
+    "gallery/images/0f1cb7c33f6cc51ea4592a51ae2857d3eaba6376f69792a43157f8f975189d84/barnards-loop-100-hours-5d4bb143ee.jpg": {
+      "sha256": "0f1cb7c33f6cc51ea4592a51ae2857d3eaba6376f69792a43157f8f975189d84",
+      "bytes": 2028204
+    },
     "gallery/images/0f7ebe10adcb18a9c17484ec275c8a58b0c4cc11cd896041e31cb0d8484f78ae/sh2-157-ngc7635-m52-lobster-claw-bubble-5h-ha-2h-sii-9331214b86.jpg": {
       "sha256": "0f7ebe10adcb18a9c17484ec275c8a58b0c4cc11cd896041e31cb0d8484f78ae",
       "bytes": 913791
@@ -153,6 +157,10 @@
     "gallery/images/111ae223b747b67ce4ba6a9622313cc55945a5517791e302c12466566c5ff571/m25-36-mins-88babb7311.jpg": {
       "sha256": "111ae223b747b67ce4ba6a9622313cc55945a5517791e302c12466566c5ff571",
       "bytes": 490068
+    },
+    "gallery/images/11330c1c00308768d7c917138a9f21959c00a3039ccb15313005cb6e17695d45/barnards-loop-100-hours-290bf10eda.jpg": {
+      "sha256": "11330c1c00308768d7c917138a9f21959c00a3039ccb15313005cb6e17695d45",
+      "bytes": 15522227
     },
     "gallery/images/117e229c4ec5e599631d75b9a17ae3a5999bfc9b16d906b4350df8ba99745e26/ngc2237-the-rosette-nebula-complex-detail-rosette-compare-hoo-5bab24ec24.jpg": {
       "sha256": "117e229c4ec5e599631d75b9a17ae3a5999bfc9b16d906b4350df8ba99745e26",
@@ -666,6 +674,10 @@
       "sha256": "44239a9aff13016f374f0351067643d16b9bd3439d59901e58a0ba4bc18ac223",
       "bytes": 230810
     },
+    "gallery/images/444ebbcae4207ac497506fc4b7123acb06489af77315cc698f341b17a796decc/barnards-loop-100-hours-9b90f8bec8.jpg": {
+      "sha256": "444ebbcae4207ac497506fc4b7123acb06489af77315cc698f341b17a796decc",
+      "bytes": 268434
+    },
     "gallery/images/44caac1caa681a33b139c893d45b64f5db50b45512f20f6bc2393d2eca0d160b/ic1805-heart-nebula-145-minutes-faux-sho-6c1a866d85.jpg": {
       "sha256": "44caac1caa681a33b139c893d45b64f5db50b45512f20f6bc2393d2eca0d160b",
       "bytes": 533516
@@ -1134,6 +1146,10 @@
       "sha256": "8038cce9422766446ca2568e84272dc7adc8000270546990fb4ca0ce9346a2e3",
       "bytes": 281755
     },
+    "gallery/images/8049de0b015947822bcc309f1f7c5c883eb69675768446667ae6241f68c6da6b/barnards-loop-100-hours-annotated-dbf418e42c.jpg": {
+      "sha256": "8049de0b015947822bcc309f1f7c5c883eb69675768446667ae6241f68c6da6b",
+      "bytes": 2940558
+    },
     "gallery/images/80944ffcc5c942ecdea85a374f5ea93f5e3db19e6392a748b792a31587332198/m31-andromeda-galaxy-25h-compare-after-at2026aabo-42802f9ed7.jpg": {
       "sha256": "80944ffcc5c942ecdea85a374f5ea93f5e3db19e6392a748b792a31587332198",
       "bytes": 785453
@@ -1486,6 +1502,10 @@
       "sha256": "afe22c43e262de5dc2d1a619d83341b25dd1e4759695e7b4d9b3709a7dd91fb2",
       "bytes": 234013
     },
+    "gallery/images/b0025a6ba77e2bac99fa301b7d0eaa6f5edf4f0c810663e5cd76aad939881f78/barnards-loop-100-hours-hero-3bcaf7b5ac.jpg": {
+      "sha256": "b0025a6ba77e2bac99fa301b7d0eaa6f5edf4f0c810663e5cd76aad939881f78",
+      "bytes": 975330
+    },
     "gallery/images/b04cfda2d8029c6241b6f4ea4bf25d300dddb14e1fe6a304601787439c23c2ae/m8-m20-lagoon-nebula-trifid-nebula-hero-a5d04d79b6.jpg": {
       "sha256": "b04cfda2d8029c6241b6f4ea4bf25d300dddb14e1fe6a304601787439c23c2ae",
       "bytes": 3617607
@@ -1585,6 +1605,10 @@
     "gallery/images/bc241308046d0e643515883db6b80179b057ff7334c3ab93c6ad709971f34508/m87-with-visible-relativistic-black-hole-jet-detail-jet-64f5f14c7a.jpg": {
       "sha256": "bc241308046d0e643515883db6b80179b057ff7334c3ab93c6ad709971f34508",
       "bytes": 14919
+    },
+    "gallery/images/bc363c7ecc4d85902282f9d41810bb7625aa1e8f4ec28ebb1b1075fa8dd7b5d0/barnards-loop-100-hours-annotated-27d5089649.jpg": {
+      "sha256": "bc363c7ecc4d85902282f9d41810bb7625aa1e8f4ec28ebb1b1075fa8dd7b5d0",
+      "bytes": 29520397
     },
     "gallery/images/bd185d4d51fef26b2908ab5b0b61b5ee78cfeeee76e69c6eefb19c6045c874c2/ngc7331-deer-lick-group-detail-stephans-quintet-2197864aec.jpg": {
       "sha256": "bd185d4d51fef26b2908ab5b0b61b5ee78cfeeee76e69c6eefb19c6045c874c2",
