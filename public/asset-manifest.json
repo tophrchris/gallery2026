@@ -1550,6 +1550,10 @@
       "sha256": "b948556be815a24298efce12be627d42198ca08ed32c2ee45e2989ba363d8d15",
       "bytes": 475257
     },
+    "gallery/images/b95160e63c96784686af32d6d07f3e564fedf05b8648e20ed6b52c0e635e7103/barnards-loop-100-hours-be15e658d7.jpg": {
+      "sha256": "b95160e63c96784686af32d6d07f3e564fedf05b8648e20ed6b52c0e635e7103",
+      "bytes": 348470
+    },
     "gallery/images/b977ad813a9a2b96e6c90068827cedd167261ef49c7e27b4011ec5167a491f9d/m27-dumbbell-nebula-4-5h-hero-d6cc60f094.jpg": {
       "sha256": "b977ad813a9a2b96e6c90068827cedd167261ef49c7e27b4011ec5167a491f9d",
       "bytes": 889491
@@ -1729,6 +1733,10 @@
     "gallery/images/c61947648b9caa4d20a14ca02692e95be499fbd4d8b94fa95feb2f175da5a1d5/ngc1499-california-nebula-6-hours-ce0e415966.jpg": {
       "sha256": "c61947648b9caa4d20a14ca02692e95be499fbd4d8b94fa95feb2f175da5a1d5",
       "bytes": 373977
+    },
+    "gallery/images/c69b40243e99386e520b2d0523a147a59a66220a4f13dd1932ac547e65273aa6/barnards-loop-100-hours-annotated-ef08136882.jpg": {
+      "sha256": "c69b40243e99386e520b2d0523a147a59a66220a4f13dd1932ac547e65273aa6",
+      "bytes": 390931
     },
     "gallery/images/c6a9d94c1d7041525759a5f9ed4ac8773633709dd1893c627486727c2c96a7fa/ngc6604-m16-m17-m24-m21-m20-m8-nest-nebula-eagle-nebula-swan-nebula-smal-d7060a2921.jpg": {
       "sha256": "c6a9d94c1d7041525759a5f9ed4ac8773633709dd1893c627486727c2c96a7fa",
