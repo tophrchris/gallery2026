@@ -38,6 +38,10 @@
       "sha256": "020f1420083afa127dbf267e7a8e09b9a805877c7f99d6b6f9e3e298f4278e93",
       "bytes": 258686
     },
+    "gallery/images/022a07655e0e9c57206eeb8103be8d11ead5d9828ea4656a3505c71479e116c8/m42-orion-nebula-hoo56h35m-soo19h4m-compare-roman-space-telescope-86c949db96.jpg": {
+      "sha256": "022a07655e0e9c57206eeb8103be8d11ead5d9828ea4656a3505c71479e116c8",
+      "bytes": 992605
+    },
     "gallery/images/02beabb0b7372f8229fb7de42b1bf3d869adcb06058f51b56a2b8c64010785b6/ngc147-ngc-185-local-group-galaxies-2h-39a16eec67.jpg": {
       "sha256": "02beabb0b7372f8229fb7de42b1bf3d869adcb06058f51b56a2b8c64010785b6",
       "bytes": 580403
@@ -377,6 +381,10 @@
     "gallery/images/241aaa2842ba6a69c92156f41c2bdb0c9d0787b254b9de7ccb17f1d0c2405741/ic434-horsehead-nebula-2h15m-a0fa83b3b0.jpg": {
       "sha256": "241aaa2842ba6a69c92156f41c2bdb0c9d0787b254b9de7ccb17f1d0c2405741",
       "bytes": 3974863
+    },
+    "gallery/images/2434f2814346a27a5559adae571fdd52ea570b6f073347def1da5eed60cf4832/m42-orion-nebula-hoo56h35m-soo19h4m-compare-backyard-e12ec147b6.jpg": {
+      "sha256": "2434f2814346a27a5559adae571fdd52ea570b6f073347def1da5eed60cf4832",
+      "bytes": 1602470
     },
     "gallery/images/250f1daa5fa8b09ed1e24806e84c7ec500c5f86fea0f0a1b42f97d6a0a1ea6e8/m42-m43-orion-12-hours-detail-m43-dec20c5729.jpg": {
       "sha256": "250f1daa5fa8b09ed1e24806e84c7ec500c5f86fea0f0a1b42f97d6a0a1ea6e8",
@@ -810,6 +818,10 @@
       "sha256": "58286f1efda353ec70a10fb2b79545474f5c2f5969769cd4151cedbd4450b09b",
       "bytes": 125169
     },
+    "gallery/images/589d008d0bdf466464e551e41b40520485adad449f5e4b2d23ee24858764e4ea/m42-orion-nebula-hoo56h35m-soo19h4m-compare-combined-b5e51abfbb.jpg": {
+      "sha256": "589d008d0bdf466464e551e41b40520485adad449f5e4b2d23ee24858764e4ea",
+      "bytes": 2069441
+    },
     "gallery/images/58da14fb72d95477a098f5d3a0be2a755cb5081fba9c606829a0705c0cde102c/sh2-157-ngc7635-m52-lobster-claw-bubble-8h-sv-6hha-efaa1ba2d2.jpg": {
       "sha256": "58da14fb72d95477a098f5d3a0be2a755cb5081fba9c606829a0705c0cde102c",
       "bytes": 471103
@@ -869,6 +881,10 @@
     "gallery/images/5f1f0a6f096afb589c436253f2105a1177688a5388fd159673f865c9fe4e1db4/m-109-66-minutes-detail-m-109-3ad6b8cf31.jpg": {
       "sha256": "5f1f0a6f096afb589c436253f2105a1177688a5388fd159673f865c9fe4e1db4",
       "bytes": 15362
+    },
+    "gallery/images/5f4f6028d8155d0fdc7bf2699e4545ed127eae881809770effdc4d0bee0bc439/m42-orion-nebula-hoo56h35m-soo19h4m-compare-roman-space-telescope-80cbf053f4.jpg": {
+      "sha256": "5f4f6028d8155d0fdc7bf2699e4545ed127eae881809770effdc4d0bee0bc439",
+      "bytes": 2998258
     },
     "gallery/images/5fb2a5bbcc0e4b56c52d89e5a30bb6c3e51a8d87790f65d2a435ec16589552dc/ngc2359-thors-helmet-nebula-e64ff5bec1.jpg": {
       "sha256": "5fb2a5bbcc0e4b56c52d89e5a30bb6c3e51a8d87790f65d2a435ec16589552dc",
@@ -1838,6 +1854,10 @@
       "sha256": "cf76f0be48f83d8f5f94ce79efdee794b8d6330c5ff0dca00a73a999b6ca5c4e",
       "bytes": 312990
     },
+    "gallery/images/cfc89fd461f48eb5043d87a8fc67f532ccecd839fa6fafd83192b507c96e7b1f/m42-orion-nebula-hoo56h35m-soo19h4m-compare-backyard-c042f09313.jpg": {
+      "sha256": "cfc89fd461f48eb5043d87a8fc67f532ccecd839fa6fafd83192b507c96e7b1f",
+      "bytes": 496845
+    },
     "gallery/images/cfca5e118c50b8385c5a446e44969ebefb9aaa8cc9ace3a5593def42d2a7a633/m100-42-mins-a16bc0deea.jpg": {
       "sha256": "cfca5e118c50b8385c5a446e44969ebefb9aaa8cc9ace3a5593def42d2a7a633",
       "bytes": 407666
@@ -2030,6 +2050,10 @@
       "sha256": "e6d84c5318e3632f629ef37cbe04ddecbfbbb536f612c28f7503e2aaa39a1da9",
       "bytes": 954370
     },
+    "gallery/images/e79d2f57a883dd5d0c9f12cce7206a72636583d8efb0f979e8c1dee7b801e88d/m42-orion-nebula-hoo56h35m-soo19h4m-compare-combined-2ff39a613b.jpg": {
+      "sha256": "e79d2f57a883dd5d0c9f12cce7206a72636583d8efb0f979e8c1dee7b801e88d",
+      "bytes": 661286
+    },
     "gallery/images/e7c7c41f97ea3ca6a67dfc01c9dd6288eade1ff64e3d80da1471225f7c4b4f59/ngc-7000-sh2119-ic5070-north-america-nebula-clamshell-nebula-pelican-neb-0f7b0c4c40.jpg": {
       "sha256": "e7c7c41f97ea3ca6a67dfc01c9dd6288eade1ff64e3d80da1471225f7c4b4f59",
       "bytes": 376701
@@ -2169,6 +2193,10 @@
     "gallery/images/f1bc2154868b0f269ad0419163984f9f10e71e1a156b81323926d29e4be09bb7/ic1396-elephant-trunk-nebula-11-hours-compare-sho-03791c5e48.jpg": {
       "sha256": "f1bc2154868b0f269ad0419163984f9f10e71e1a156b81323926d29e4be09bb7",
       "bytes": 10043595
+    },
+    "gallery/images/f1cdda4e426a0234764beee78e44268859f38370c4132f04a64a2ca1523f5a29/m42-orion-nebula-hoo56h35m-soo19h4m-6fc5b2be91.jpg": {
+      "sha256": "f1cdda4e426a0234764beee78e44268859f38370c4132f04a64a2ca1523f5a29",
+      "bytes": 211126
     },
     "gallery/images/f216ccb817087c5a3f1eb10d7985efb5f5cb6433fd7a37165a8449a88027de3b/m97-m108-owl-nebula-surfboard-galaxy-958f6c18dd.jpg": {
       "sha256": "f216ccb817087c5a3f1eb10d7985efb5f5cb6433fd7a37165a8449a88027de3b",
