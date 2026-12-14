@@ -46,6 +46,10 @@
       "sha256": "02beabb0b7372f8229fb7de42b1bf3d869adcb06058f51b56a2b8c64010785b6",
       "bytes": 580403
     },
+    "gallery/images/0323b92fec521a489dcd40b07343869c04ac906df47b0452d4a0f6cbaff8a57f/m42-orion-nebula-hoo56h35m-soo19h4m-detail-m43-010cd1972d.jpg": {
+      "sha256": "0323b92fec521a489dcd40b07343869c04ac906df47b0452d4a0f6cbaff8a57f",
+      "bytes": 348000
+    },
     "gallery/images/044ad10b5866355c15b1acf3eb9541c916ef8e5a10196afd9c6d536d3cb5b0b7/m78-casper-the-friendly-ghost-nebula-9h-hero-f3fe6994a3.jpg": {
       "sha256": "044ad10b5866355c15b1acf3eb9541c916ef8e5a10196afd9c6d536d3cb5b0b7",
       "bytes": 1058175
@@ -1253,6 +1257,10 @@
     "gallery/images/87705fa10d85bdf1680e1cbeead1627c8ea70df400205cbeb7840bfb47f896ac/m81-m82-bodes-galaxy-cigar-galaxy-10-5h-rgb-7h-ha-detail-m81-46b849ba7d.jpg": {
       "sha256": "87705fa10d85bdf1680e1cbeead1627c8ea70df400205cbeb7840bfb47f896ac",
       "bytes": 49429
+    },
+    "gallery/images/878078a8da06421a37bab2ead2de3d0acef52a3d74d4ee8e402e597d187a9e77/m42-orion-nebula-hoo56h35m-soo19h4m-detail-m42-38c18dfefb.jpg": {
+      "sha256": "878078a8da06421a37bab2ead2de3d0acef52a3d74d4ee8e402e597d187a9e77",
+      "bytes": 341404
     },
     "gallery/images/88456db38b796f315f23ff16bec5d2365de835559854c46713df8314c58da9ba/barnards-loop-8-hours-d0870a7be2.jpg": {
       "sha256": "88456db38b796f315f23ff16bec5d2365de835559854c46713df8314c58da9ba",
