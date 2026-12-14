@@ -582,6 +582,10 @@
       "sha256": "37ad316f0ef25b6b2df73870c881713e6da2d00a1ef8b096dd7728d183608901",
       "bytes": 482081
     },
+    "gallery/images/38641abe7c9e5a43c4af370e35d8d0c27d304413cb9ab09f246c12736a5056d5/m4-m47-ngc2348-3h30m-63d5f7d1a2.jpg": {
+      "sha256": "38641abe7c9e5a43c4af370e35d8d0c27d304413cb9ab09f246c12736a5056d5",
+      "bytes": 613797
+    },
     "gallery/images/388572fed77d98ebcbf25c1941db5f44eaaef7069c3745167034e5f77145909d/ngc2244-rosette-nebula-ha-11h-sii-12h-d9b8874718.jpg": {
       "sha256": "388572fed77d98ebcbf25c1941db5f44eaaef7069c3745167034e5f77145909d",
       "bytes": 262515
@@ -717,6 +721,10 @@
     "gallery/images/47b77ddccffeb4e8df65dc3bdc44171c4978e50b6f3a87e2fd8d4dc8637ca9c2/m105-m96-m95-3h45m-d13c4bc1d0.jpg": {
       "sha256": "47b77ddccffeb4e8df65dc3bdc44171c4978e50b6f3a87e2fd8d4dc8637ca9c2",
       "bytes": 163677
+    },
+    "gallery/images/47ce77cdd0266c4e5736efba03306883aebaecd4d4a61cd8af099f8ff83a6d63/m4-m47-ngc2348-3h30m-detail-ngc2348-9df81eeb0a.jpg": {
+      "sha256": "47ce77cdd0266c4e5736efba03306883aebaecd4d4a61cd8af099f8ff83a6d63",
+      "bytes": 200804
     },
     "gallery/images/485778ab2f7964a53570646a3ff55a02efd61b2cd10b003b5a9aa32876ab961b/m51-whirlpool-26-hours-df4ac2a879.jpg": {
       "sha256": "485778ab2f7964a53570646a3ff55a02efd61b2cd10b003b5a9aa32876ab961b",
@@ -1129,6 +1137,10 @@
     "gallery/images/7ad1265c0ae5d71dd447dd92edaec21e344c4f37d6e04468c8a198e6599a137a/m63-3-5h-24c7ddcba7.jpg": {
       "sha256": "7ad1265c0ae5d71dd447dd92edaec21e344c4f37d6e04468c8a198e6599a137a",
       "bytes": 24352
+    },
+    "gallery/images/7b6dfeaddde497bb166f3a2f0349ec617577d9022ec7abe0ed4b8bfe11f6daab/m4-m47-ngc2348-3h30m-detail-m46-d7c29b06f3.jpg": {
+      "sha256": "7b6dfeaddde497bb166f3a2f0349ec617577d9022ec7abe0ed4b8bfe11f6daab",
+      "bytes": 499778
     },
     "gallery/images/7b6ebf0792dd18c91d568c39a0d519c9f011376b2940b1a791b497d387f2a929/ngc7380-wizard-nebula-sho-6-75h-ha-6-25h-sii-6ca83b5f82.jpg": {
       "sha256": "7b6ebf0792dd18c91d568c39a0d519c9f011376b2940b1a791b497d387f2a929",
@@ -1577,6 +1589,10 @@
     "gallery/images/b430af8e8e05a4bbd544d11ded56b49ad84703f8f97e758155a41fa52b1f4ac3/m42-orion-nebula-ha-5h-sv-4h45m-detail-m43-879cc9e519.jpg": {
       "sha256": "b430af8e8e05a4bbd544d11ded56b49ad84703f8f97e758155a41fa52b1f4ac3",
       "bytes": 126013
+    },
+    "gallery/images/b448c0ad3fe7d7237fa337487a6e0a8c88044aa72b80344b2763bc3426184345/m4-m47-ngc2348-3h30m-detail-m47-97d9086ede.jpg": {
+      "sha256": "b448c0ad3fe7d7237fa337487a6e0a8c88044aa72b80344b2763bc3426184345",
+      "bytes": 325310
     },
     "gallery/images/b4f07e23cc40994e1cd03e11108bec4ac868201f104634c86308fa356da3cb90/ngc-281-pacman-nebula-sho-compare-ebbca6e08b.jpg": {
       "sha256": "b4f07e23cc40994e1cd03e11108bec4ac868201f104634c86308fa356da3cb90",
@@ -2038,6 +2054,10 @@
       "sha256": "e19b882ab89b9a751831ab20d0f67421d7ff801282f5a0b0acd053f4b6f48b41",
       "bytes": 1795788
     },
+    "gallery/images/e21307b1a235745367c2c4f69e5e48e30fc549e942186e129e610c8ae1da4dae/m10-20m-c568e758d9.jpg": {
+      "sha256": "e21307b1a235745367c2c4f69e5e48e30fc549e942186e129e610c8ae1da4dae",
+      "bytes": 256025
+    },
     "gallery/images/e22283f7a42d8ea98a9cdfba657c41e5a665036de6b32cadda1c9d8412af4fa5/ngc7331-deer-lick-group-compare-before-sn2026aaiv-19d05feca3.jpg": {
       "sha256": "e22283f7a42d8ea98a9cdfba657c41e5a665036de6b32cadda1c9d8412af4fa5",
       "bytes": 253739
@@ -2125,6 +2145,10 @@
     "gallery/images/e9bf25cc4382f012d6be3a616a3e89378815a153d94d06e633b2d67c59789229/m5-36-mins-a418d6e9b5.jpg": {
       "sha256": "e9bf25cc4382f012d6be3a616a3e89378815a153d94d06e633b2d67c59789229",
       "bytes": 148033
+    },
+    "gallery/images/ea90ad5326a2ce62114a559583d2d9010e98a9f4c13fb38cc009e02f21a34301/m23-14m-fe00b1d37b.jpg": {
+      "sha256": "ea90ad5326a2ce62114a559583d2d9010e98a9f4c13fb38cc009e02f21a34301",
+      "bytes": 867072
     },
     "gallery/images/ea92a968ccda80f206511d6c7c4bf46740695a492207731343f0a860ea917479/north-america-on-fire-ngc7000-figure-capture-studio-ngc7000-composition-b6f053f8fc.jpg": {
       "sha256": "ea92a968ccda80f206511d6c7c4bf46740695a492207731343f0a860ea917479",
