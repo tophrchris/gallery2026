@@ -454,6 +454,10 @@
       "sha256": "2becabf9aab59426219cd485f048912ba80fcc5567ff44813432854728363f2e",
       "bytes": 167065
     },
+    "gallery/images/2c2f115caacb6753c0cda73c3315e10c2f054ee3e343d54adbb8197aa81db46f/m42-orion-nebula-hoo56h35m-soo19h4m-compare-backyard-7ad59d919d.jpg": {
+      "sha256": "2c2f115caacb6753c0cda73c3315e10c2f054ee3e343d54adbb8197aa81db46f",
+      "bytes": 1988560
+    },
     "gallery/images/2c529932ff2685609d07c2b7c97df4bad78827c72b3011356a557a081b61eed8/ngc2264-cone-nebula-6-5h-3a1a11460c.jpg": {
       "sha256": "2c529932ff2685609d07c2b7c97df4bad78827c72b3011356a557a081b61eed8",
       "bytes": 298772
@@ -702,6 +706,10 @@
       "sha256": "460ee7f3ace8c1dd463a152c75050d39c58fbc76fc6ac463330035c79c9d0e0d",
       "bytes": 367311
     },
+    "gallery/images/4633730f4640e180622c2ecc42f47bff54de5a25fc5dcc04c985d798945420d9/m42-orion-nebula-hoo56h35m-soo19h4m-compare-backyard-39581ff1a5.jpg": {
+      "sha256": "4633730f4640e180622c2ecc42f47bff54de5a25fc5dcc04c985d798945420d9",
+      "bytes": 709572
+    },
     "gallery/images/47b77ddccffeb4e8df65dc3bdc44171c4978e50b6f3a87e2fd8d4dc8637ca9c2/m105-m96-m95-3h45m-d13c4bc1d0.jpg": {
       "sha256": "47b77ddccffeb4e8df65dc3bdc44171c4978e50b6f3a87e2fd8d4dc8637ca9c2",
       "bytes": 163677
@@ -709,6 +717,10 @@
     "gallery/images/485778ab2f7964a53570646a3ff55a02efd61b2cd10b003b5a9aa32876ab961b/m51-whirlpool-26-hours-df4ac2a879.jpg": {
       "sha256": "485778ab2f7964a53570646a3ff55a02efd61b2cd10b003b5a9aa32876ab961b",
       "bytes": 304565
+    },
+    "gallery/images/48639f6cbe9b085f0bfc78f307fe97cce66d0f248280c9787540c1965f25d454/m42-orion-nebula-hoo56h35m-soo19h4m-compare-combined-19368f3827.jpg": {
+      "sha256": "48639f6cbe9b085f0bfc78f307fe97cce66d0f248280c9787540c1965f25d454",
+      "bytes": 2075870
     },
     "gallery/images/48b33d6036acb18c08d8ccbb0511188c7b2fea12a8ff1140c4cbf2eac05bcfc7/ngc7635-bubble-nebula-1h45m-9b8ab02182.jpg": {
       "sha256": "48b33d6036acb18c08d8ccbb0511188c7b2fea12a8ff1140c4cbf2eac05bcfc7",
@@ -1182,6 +1194,10 @@
       "sha256": "8207d3108e4928341709481d116ff649d73f334595a5cac5e0c4a84e6653d7f4",
       "bytes": 51060
     },
+    "gallery/images/8264fd1465bffcede15acbf2b74e05c136bee9d9bc3d12f63a7f7ac94fb3d615/m42-orion-nebula-hoo56h35m-soo19h4m-6fc5b2be91.jpg": {
+      "sha256": "8264fd1465bffcede15acbf2b74e05c136bee9d9bc3d12f63a7f7ac94fb3d615",
+      "bytes": 322200
+    },
     "gallery/images/826db90339447238818381df43e0c546fe9a57495b50ea8ce1cbc30ca40f26f6/ngc-7023-iris-nebula-c27d6a8255.jpg": {
       "sha256": "826db90339447238818381df43e0c546fe9a57495b50ea8ce1cbc30ca40f26f6",
       "bytes": 95891
@@ -1345,6 +1361,10 @@
     "gallery/images/96d30d5bedb9400bdff2fd1542734564b03592651f2223ccba08f8323df40175/ic1848-soul-nebula-5h-ha-5-5h-sii-dccce901c7.jpg": {
       "sha256": "96d30d5bedb9400bdff2fd1542734564b03592651f2223ccba08f8323df40175",
       "bytes": 298929
+    },
+    "gallery/images/974e9e95f968cd9194b6f651ce6d22623ea7ec030f67c27e67cb0d58974d56a1/m42-orion-nebula-hoo56h35m-soo19h4m-compare-backyard-with-roman-stars-cedf14b43a.jpg": {
+      "sha256": "974e9e95f968cd9194b6f651ce6d22623ea7ec030f67c27e67cb0d58974d56a1",
+      "bytes": 3306343
     },
     "gallery/images/975cf94d2bd376a47da899d855c7be05da5836ff0a34672a684de25edcad81ac/milkyway-aurigae-1h-30m-8ea3f95d35.jpg": {
       "sha256": "975cf94d2bd376a47da899d855c7be05da5836ff0a34672a684de25edcad81ac",
@@ -1774,6 +1794,10 @@
       "sha256": "c61947648b9caa4d20a14ca02692e95be499fbd4d8b94fa95feb2f175da5a1d5",
       "bytes": 373977
     },
+    "gallery/images/c697533bdf54c4c2264cfdb76ce1df710cf9c6ae65f8ea3fe86dd015b394b471/m42-orion-nebula-hoo56h35m-soo19h4m-compare-combined-516c1dff8a.jpg": {
+      "sha256": "c697533bdf54c4c2264cfdb76ce1df710cf9c6ae65f8ea3fe86dd015b394b471",
+      "bytes": 718253
+    },
     "gallery/images/c69b40243e99386e520b2d0523a147a59a66220a4f13dd1932ac547e65273aa6/barnards-loop-100-hours-annotated-ef08136882.jpg": {
       "sha256": "c69b40243e99386e520b2d0523a147a59a66220a4f13dd1932ac547e65273aa6",
       "bytes": 390931
@@ -2026,6 +2050,10 @@
       "sha256": "e5a6b71913e91688d44c58d7b3d0b85ea449cbdbf2414d09946ef66442923e5f",
       "bytes": 1167492
     },
+    "gallery/images/e5f7c66f138a81115378913f12d98186dfd10062303baaa49ae16ee8c0f1c197/m42-orion-nebula-hoo56h35m-soo19h4m-compare-backyard-with-roman-stars-f9b9b33aea.jpg": {
+      "sha256": "e5f7c66f138a81115378913f12d98186dfd10062303baaa49ae16ee8c0f1c197",
+      "bytes": 1223019
+    },
     "gallery/images/e61cb5efebb0eafc237877b678831963664d6d7e8c155513dfa125773834662d/m3-18-mins-177420847b.jpg": {
       "sha256": "e61cb5efebb0eafc237877b678831963664d6d7e8c155513dfa125773834662d",
       "bytes": 126632
@@ -2173,6 +2201,10 @@
     "gallery/images/f0f48636426ec9f7b0c2a0c5f10d54c5c08de80da89094cd89d98bc377ff7a6a/ngc7380-wizard-nebula-6-75-hours-0ceb4c4863.jpg": {
       "sha256": "f0f48636426ec9f7b0c2a0c5f10d54c5c08de80da89094cd89d98bc377ff7a6a",
       "bytes": 180090
+    },
+    "gallery/images/f1218485a94fd10956d0003a77ade2d1c196dfb7ee1b1b27e945177c6367bdf3/m42-orion-nebula-hoo56h35m-soo19h4m-hero-b7cbf1bb76.jpg": {
+      "sha256": "f1218485a94fd10956d0003a77ade2d1c196dfb7ee1b1b27e945177c6367bdf3",
+      "bytes": 1120472
     },
     "gallery/images/f168330df4067523bea6c980040c553696c6d8f7029575db2f875fd1cac231d5/ic434-horsehead-nebula-3h15m-second-draft-hero-cf5e840837.jpg": {
       "sha256": "f168330df4067523bea6c980040c553696c6d8f7029575db2f875fd1cac231d5",
