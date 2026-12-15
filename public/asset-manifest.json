@@ -370,6 +370,10 @@
       "sha256": "23a39505929840b07f963859fce9819fa8b952f0e654d94820f1070d5eb01099",
       "bytes": 129723
     },
+    "gallery/images/23ec1b216b2a45fcd8cd6c2d9b41f2426b9c163b4a465fce955fe24ba85d72a7/ngc2467-skull-and-crossbones-nebula-compare-sho-hoo-blend-6f37effc3f.jpg": {
+      "sha256": "23ec1b216b2a45fcd8cd6c2d9b41f2426b9c163b4a465fce955fe24ba85d72a7",
+      "bytes": 2705720
+    },
     "gallery/images/240f026b922d33f916ea104de3d230cc5d853277bae4e6be3e45bb0401c65cb1/ic1805-ic1848-heart-nebula-soul-nebula-compare-draft-1d131dfda4.jpg": {
       "sha256": "240f026b922d33f916ea104de3d230cc5d853277bae4e6be3e45bb0401c65cb1",
       "bytes": 3001167
@@ -766,6 +770,14 @@
       "sha256": "4cd05492d39d7ee3820a626b2f49028252a756048b8ae7bc5edcc021e2115a04",
       "bytes": 324905
     },
+    "gallery/images/4e82c6c20c105ec63fec9e5a7f5a343c4b4aac2a590d8c7c41cfab1e664373e8/ngc2467-skull-and-crossbones-nebula-compare-sho-ha-2h45m-sii-1h45m-67361af767.jpg": {
+      "sha256": "4e82c6c20c105ec63fec9e5a7f5a343c4b4aac2a590d8c7c41cfab1e664373e8",
+      "bytes": 760092
+    },
+    "gallery/images/4f165d90031fda6da4e44d251eaf2c407435a64d2ecde3fe7db8ba51675e2d88/ngc2467-skull-and-crossbones-nebula-compare-sho-ha-2h45m-sii-1h45m-8ea7aa0055.jpg": {
+      "sha256": "4f165d90031fda6da4e44d251eaf2c407435a64d2ecde3fe7db8ba51675e2d88",
+      "bytes": 2070616
+    },
     "gallery/images/4f525c70a9a2ff5d1ceccca12a3d32b50ff558cf8993d1fbfd18adcdeede3b53/m87-with-visible-relativistic-black-hole-jet-05c4c05246.jpg": {
       "sha256": "4f525c70a9a2ff5d1ceccca12a3d32b50ff558cf8993d1fbfd18adcdeede3b53",
       "bytes": 19655
@@ -886,6 +898,10 @@
       "sha256": "5be103949398b309944a955a0b167ea6bd27c771d12fd8c3eaeb6a85a992f404",
       "bytes": 1030389
     },
+    "gallery/images/5c01de9130bffac7296a241ae81c27627a968fd21766c02daa18ad111af27f33/cygnus-region-sho-ha-28h-sii-18h-hero-687960391e.jpg": {
+      "sha256": "5c01de9130bffac7296a241ae81c27627a968fd21766c02daa18ad111af27f33",
+      "bytes": 1437691
+    },
     "gallery/images/5ce98cf983a50977bda78eee0127563241dbe72887468af98f080f6869c9e22c/m81-m82-bodes-galaxy-cigar-galaxy-12h-rgb-5h-ha-f4bea647ff.jpg": {
       "sha256": "5ce98cf983a50977bda78eee0127563241dbe72887468af98f080f6869c9e22c",
       "bytes": 148575
@@ -970,6 +986,10 @@
       "sha256": "644cbc343c866778b4a930a42032cabcb9224ff814b44c575d71be19e6f98966",
       "bytes": 446611
     },
+    "gallery/images/64712d6cc889f29afca9831b175f7b2cdd8b7da5f5e3fc7d7df0c6132a942db8/ngc2467-skull-and-crossbones-nebula-compare-sho-hoo-blend-4ac66fe12f.jpg": {
+      "sha256": "64712d6cc889f29afca9831b175f7b2cdd8b7da5f5e3fc7d7df0c6132a942db8",
+      "bytes": 872726
+    },
     "gallery/images/651a4454366287b98e8b59042adcd404f4040fcc20804a0cb22193648d4a0e6c/ngc7000-ic5070-sh2-119-north-america-nebula-pelican-nebula-clamshell-neb-e033bc73d2.jpg": {
       "sha256": "651a4454366287b98e8b59042adcd404f4040fcc20804a0cb22193648d4a0e6c",
       "bytes": 5216473
@@ -1025,6 +1045,10 @@
     "gallery/images/6a0d69cb401e50d75efe40a80f2d369ad4152107c106b4c4d3ff7d92e6eceed9/m42-orion-nebula-3h15m-hoo-hero-967210031b.jpg": {
       "sha256": "6a0d69cb401e50d75efe40a80f2d369ad4152107c106b4c4d3ff7d92e6eceed9",
       "bytes": 3430716
+    },
+    "gallery/images/6a7cd7212474a73bbbd41dc001d13c7a81a24c95eea06daf304ea93e1afdb36e/ngc-5985-ngc5982-ngc5981-ngc5976-dracos-triplet-5h45m-annotated-50352af49e.jpg": {
+      "sha256": "6a7cd7212474a73bbbd41dc001d13c7a81a24c95eea06daf304ea93e1afdb36e",
+      "bytes": 4368201
     },
     "gallery/images/6bd66ce7894495d1b1cd88886afb17c6366bdb4f4a3cfd5cfd032d0ac523e0c8/ngc1333-embryo-nebula-6h30m-hero-2d149c7c45.jpg": {
       "sha256": "6bd66ce7894495d1b1cd88886afb17c6366bdb4f4a3cfd5cfd032d0ac523e0c8",
@@ -1121,6 +1145,10 @@
     "gallery/images/7997c3facaa9a211a1d9ae9525f58520b51fb2a4cdbf3b8684da70e071368ca0/ngc7000-ic5070-ic1318-north-america-nebula-pelican-nebula-butterfly-nebu-e63fc67f59.jpg": {
       "sha256": "7997c3facaa9a211a1d9ae9525f58520b51fb2a4cdbf3b8684da70e071368ca0",
       "bytes": 433093
+    },
+    "gallery/images/79c1043a27e55832d9e0238f0a97e437c28258ff57d1b7a85faf1f96675c16a1/ngc2467-skull-and-crossbones-nebula-compare-sho-ha-2h45m-sii-1h45m-lr-tr-5ca02dbee7.jpg": {
+      "sha256": "79c1043a27e55832d9e0238f0a97e437c28258ff57d1b7a85faf1f96675c16a1",
+      "bytes": 993311
     },
     "gallery/images/79dad48b2323d54f6141c85dd4eaaa38ef38032086f08024f527b92e4dc59ccf/sh2101-tulip-nebula-9935e92d04.jpg": {
       "sha256": "79dad48b2323d54f6141c85dd4eaaa38ef38032086f08024f527b92e4dc59ccf",
@@ -1322,6 +1350,10 @@
       "sha256": "8fa8823743932d2867320227d6d4154db8d06813d4ec0c6eb2bfe7f721abcfc3",
       "bytes": 438402
     },
+    "gallery/images/8fa8823743932d2867320227d6d4154db8d06813d4ec0c6eb2bfe7f721abcfc3/ngc2467-skull-and-crossbones-nebula-a2efd28f0c.jpg": {
+      "sha256": "8fa8823743932d2867320227d6d4154db8d06813d4ec0c6eb2bfe7f721abcfc3",
+      "bytes": 438402
+    },
     "gallery/images/8ffd1147e50e13929868ec47500ddb8da1db9f1d03119a33fd74c8f8ae7cdbf2/ngc6604-m16-m17-m24-m21-m20-m8-nest-nebula-eagle-nebula-swan-nebula-smal-bbed7ad56e.jpg": {
       "sha256": "8ffd1147e50e13929868ec47500ddb8da1db9f1d03119a33fd74c8f8ae7cdbf2",
       "bytes": 144525
@@ -1345,6 +1377,10 @@
     "gallery/images/931564a7b370762b5c96656d97f095923f45c62cd78dbb5f29ca340f7f7400f7/sh2-188-firefox-nebula-11h-148f6cb987.jpg": {
       "sha256": "931564a7b370762b5c96656d97f095923f45c62cd78dbb5f29ca340f7f7400f7",
       "bytes": 1406680
+    },
+    "gallery/images/9431f2023567a678d45c5ca3389448ac912d90755105b67ee1761b71eaaf9fa3/ngc-2264-christmas-tree-cluster-nightscape-hoo19h-soo6h-annotated-4631f66ec0.jpg": {
+      "sha256": "9431f2023567a678d45c5ca3389448ac912d90755105b67ee1761b71eaaf9fa3",
+      "bytes": 2195757
     },
     "gallery/images/9449ae1e5cdf8615b1ce0a1b0fd716cc27aa748f9dd0452c0ed8ffd21860d54e/ic1805-ic1848-heart-and-soul-nebula-3h-ha-3h-sii-compare-l-extreme-48ecd5ff86.jpg": {
       "sha256": "9449ae1e5cdf8615b1ce0a1b0fd716cc27aa748f9dd0452c0ed8ffd21860d54e",
@@ -1562,9 +1598,17 @@
       "sha256": "b0025a6ba77e2bac99fa301b7d0eaa6f5edf4f0c810663e5cd76aad939881f78",
       "bytes": 975330
     },
+    "gallery/images/b02df373a451ce8bd0a99808d0f40d726580bc0b013ac66a9c0bebf9ecd5b028/ngc-5985-ngc5982-ngc5981-ngc5976-dracos-triplet-5h45m-annotated-50daba6e7b.jpg": {
+      "sha256": "b02df373a451ce8bd0a99808d0f40d726580bc0b013ac66a9c0bebf9ecd5b028",
+      "bytes": 998493
+    },
     "gallery/images/b04cfda2d8029c6241b6f4ea4bf25d300dddb14e1fe6a304601787439c23c2ae/m8-m20-lagoon-nebula-trifid-nebula-hero-a5d04d79b6.jpg": {
       "sha256": "b04cfda2d8029c6241b6f4ea4bf25d300dddb14e1fe6a304601787439c23c2ae",
       "bytes": 3617607
+    },
+    "gallery/images/b051a4660ec546466ca26cfb41ea9ce140e8e95b45134f944b3d5ad9fbc158a5/ngc2467-skull-and-crossbones-nebula-compare-hoo-ha-2h45m-ca03b28510.jpg": {
+      "sha256": "b051a4660ec546466ca26cfb41ea9ce140e8e95b45134f944b3d5ad9fbc158a5",
+      "bytes": 3137884
     },
     "gallery/images/b1821aa18faf9106ca0be01657b609d71450f32159e35eb8d2fdf130f5449565/m22-41-mins-a10cee1b0c.jpg": {
       "sha256": "b1821aa18faf9106ca0be01657b609d71450f32159e35eb8d2fdf130f5449565",
@@ -1581,6 +1625,10 @@
     "gallery/images/b2f97e5de66e3e70d5e2cf2e3e0d839f215f0eef4d9b1f1c81889c2f1e9f3c51/ic434-horsehead-nebula-2h15m-b27accd866.jpg": {
       "sha256": "b2f97e5de66e3e70d5e2cf2e3e0d839f215f0eef4d9b1f1c81889c2f1e9f3c51",
       "bytes": 587720
+    },
+    "gallery/images/b3641857f406cfd0e1fe9d56ed391e8d1642d5a5ccc282206205f5f4ddff4fca/ngc-2264-christmas-tree-cluster-nightscape-hoo19h-soo6h-019b545bb3.jpg": {
+      "sha256": "b3641857f406cfd0e1fe9d56ed391e8d1642d5a5ccc282206205f5f4ddff4fca",
+      "bytes": 583871
     },
     "gallery/images/b38a79fbc516e5b295fd66e1d17e6bb147f4c70441a3374f7dea1528b89b6eeb/m94-1-hour-97825438cb.jpg": {
       "sha256": "b38a79fbc516e5b295fd66e1d17e6bb147f4c70441a3374f7dea1528b89b6eeb",
@@ -1822,6 +1870,10 @@
       "sha256": "c61947648b9caa4d20a14ca02692e95be499fbd4d8b94fa95feb2f175da5a1d5",
       "bytes": 373977
     },
+    "gallery/images/c62343ef3890a7952333c8b93a68ab032bb49d54dfd71531e8d0b5d0402ac3a1/ngc-2264-christmas-tree-cluster-nightscape-hoo19h-soo6h-annotated-b9dc1c5414.jpg": {
+      "sha256": "c62343ef3890a7952333c8b93a68ab032bb49d54dfd71531e8d0b5d0402ac3a1",
+      "bytes": 16394366
+    },
     "gallery/images/c697533bdf54c4c2264cfdb76ce1df710cf9c6ae65f8ea3fe86dd015b394b471/m42-orion-nebula-hoo56h35m-soo19h4m-compare-combined-516c1dff8a.jpg": {
       "sha256": "c697533bdf54c4c2264cfdb76ce1df710cf9c6ae65f8ea3fe86dd015b394b471",
       "bytes": 718253
@@ -1857,6 +1909,10 @@
     "gallery/images/c9f14b12aa7a9ef535d20bdc4a6c381b06f9ce549a36e715a1bea14000939336/milkyway-extended-cygnus-region-5h-compare-annotated-60f579d1e9.jpg": {
       "sha256": "c9f14b12aa7a9ef535d20bdc4a6c381b06f9ce549a36e715a1bea14000939336",
       "bytes": 2833958
+    },
+    "gallery/images/ca0bc8eb81fb8431a42c1bab3d661f48e198cfabc34324fff125223ff92abbca/ngc-5985-ngc5982-ngc5981-ngc5976-dracos-triplet-5h45m-31f9f86525.jpg": {
+      "sha256": "ca0bc8eb81fb8431a42c1bab3d661f48e198cfabc34324fff125223ff92abbca",
+      "bytes": 183704
     },
     "gallery/images/ca749dca411ea8db981af0f886aec35c1f8d84e9d05538d7f724074f653b3c18/m8-m20-m21-lagoon-nebula-trifid-nebula-webbs-cross-224-minutes-detail-m2-7ca428872e.jpg": {
       "sha256": "ca749dca411ea8db981af0f886aec35c1f8d84e9d05538d7f724074f653b3c18",
@@ -2078,6 +2134,10 @@
       "sha256": "e44f7357b90124b6ad48361a35cc89e1e9ef20e9cfaa5d6d949709fb9997b580",
       "bytes": 311343
     },
+    "gallery/images/e4f19568a58029bec4a1adb33ac23aa1a1c1d1f3fc64d880ec88c4d824171f68/ngc2467-skull-and-crossbones-nebula-compare-hoo-ha-2h45m-96dd421638.jpg": {
+      "sha256": "e4f19568a58029bec4a1adb33ac23aa1a1c1d1f3fc64d880ec88c4d824171f68",
+      "bytes": 989492
+    },
     "gallery/images/e5a6b71913e91688d44c58d7b3d0b85ea449cbdbf2414d09946ef66442923e5f/ngc7000-north-america-nebula-2-hours-d5300-fma135-ce1ad65149.jpg": {
       "sha256": "e5a6b71913e91688d44c58d7b3d0b85ea449cbdbf2414d09946ef66442923e5f",
       "bytes": 1167492
@@ -2089,6 +2149,10 @@
     "gallery/images/e61cb5efebb0eafc237877b678831963664d6d7e8c155513dfa125773834662d/m3-18-mins-177420847b.jpg": {
       "sha256": "e61cb5efebb0eafc237877b678831963664d6d7e8c155513dfa125773834662d",
       "bytes": 126632
+    },
+    "gallery/images/e62843fbb4ff9a441746802c9fbd16fa9c53b5b491f6ebc38d581b7ff8f0d37c/ngc2467-skull-and-crossbones-nebula-compare-sho-ha-2h45m-sii-1h45m-lr-tr-2e552aa298.jpg": {
+      "sha256": "e62843fbb4ff9a441746802c9fbd16fa9c53b5b491f6ebc38d581b7ff8f0d37c",
+      "bytes": 2607798
     },
     "gallery/images/e6306b70ab819e1ddcee26423e97bc2d5ddc556d27ed89c8484f8dfddff089c5/m42-orion-nebula-ha-5h-sv-4h45m-detail-m42-41196719d1.jpg": {
       "sha256": "e6306b70ab819e1ddcee26423e97bc2d5ddc556d27ed89c8484f8dfddff089c5",
