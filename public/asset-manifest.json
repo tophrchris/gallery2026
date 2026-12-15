@@ -1642,6 +1642,10 @@
       "sha256": "b9a856db6c57c17930e6c3dff4eb22d3ac35038a8d18f94f0d195de2f764691d",
       "bytes": 1343248
     },
+    "gallery/images/b9bf702d2de001e95c49e8223d49ea7b5a443e843c6743a03ecaa277bc3fd222/m100-1h12m-detail-m100-a3c5965549.jpg": {
+      "sha256": "b9bf702d2de001e95c49e8223d49ea7b5a443e843c6743a03ecaa277bc3fd222",
+      "bytes": 187085
+    },
     "gallery/images/ba9ed3de4a985966ae1365d6dc6e27d6afdcd2bb4d9afe6f190c792b505a350f/m97-m108-owl-nebula-surfboard-galaxy-8-hours-detail-m97-c14a93e061.jpg": {
       "sha256": "ba9ed3de4a985966ae1365d6dc6e27d6afdcd2bb4d9afe6f190c792b505a350f",
       "bytes": 69599
@@ -2269,6 +2273,10 @@
     "gallery/images/f296ba1479bb53949a7d3ea5bfc68c357638b7997888b85c85b99da19076a7cd/m81-m82-bodes-galaxy-cigar-galaxy-90-minutes-8e3e897306.jpg": {
       "sha256": "f296ba1479bb53949a7d3ea5bfc68c357638b7997888b85c85b99da19076a7cd",
       "bytes": 411100
+    },
+    "gallery/images/f4432e66d9d88a5c33485981027fa83b83795305a76a9c09b607f35b41f4e707/m100-1h12m-5323d71472.jpg": {
+      "sha256": "f4432e66d9d88a5c33485981027fa83b83795305a76a9c09b607f35b41f4e707",
+      "bytes": 108395
     },
     "gallery/images/f4999542a78dafad439fc386a1961d3914f5940f36e2d6fcb4bddc99bd0e907f/ngc7000-north-america-nebula-88-si-102-ha-sho-e3947e9218.jpg": {
       "sha256": "f4999542a78dafad439fc386a1961d3914f5940f36e2d6fcb4bddc99bd0e907f",
