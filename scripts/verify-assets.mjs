@@ -18,7 +18,9 @@ export function assertAssetPath(relativePath) {
     throw new Error(`Unsafe or excluded asset path: ${JSON.stringify(relativePath)}`);
   }
   const vipsMetadata = /^gallery\/explorer\/.+_files\/vips-properties\.xml$/.test(relativePath);
-  if (!metadataFiles.has(relativePath) && !webExtensions.has(path.posix.extname(relativePath).toLowerCase()) && !vipsMetadata) {
+  const researchFilm = /^research\/surveys\/[a-f0-9]{64}\/films\/105\/[a-z0-9-]+\.mp4$/.test(relativePath);
+  const artemisFilm = /^gallery\/images\/[a-f0-9]{64}\/films\/105\/story-(?:(?:film|motion|path|pixels|glare)(?:-portrait)?|film-720)\.mp4$/.test(relativePath);
+  if (!metadataFiles.has(relativePath) && !researchFilm && !artemisFilm && !webExtensions.has(path.posix.extname(relativePath).toLowerCase()) && !vipsMetadata) {
     throw new Error(`Only web images and derived metadata may be published: ${relativePath}`);
   }
 }

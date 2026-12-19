@@ -218,6 +218,10 @@
       "sha256": "14132e0a4fc203c554f362d2f5733bdb70e057abb3a8b7f16631a08f322c09ac",
       "bytes": 474093
     },
+    "gallery/images/1437816046d75d15080b38aaf75d4a2a13e24a9ac5c586c4992b2b61ee014040/films/105/story-motion-portrait.mp4": {
+      "sha256": "1437816046d75d15080b38aaf75d4a2a13e24a9ac5c586c4992b2b61ee014040",
+      "bytes": 2862257
+    },
     "gallery/images/1484f5e5e844a29647a9000f964ecc6e69ad7d3e98352384e60df73c6deb2908/ngc6604-m16-m17-nest-eagle-swan-sho-10h-ha-13h-sii-76f99ec275.jpg": {
       "sha256": "1484f5e5e844a29647a9000f964ecc6e69ad7d3e98352384e60df73c6deb2908",
       "bytes": 295301
@@ -229,6 +233,10 @@
     "gallery/images/14b345b11c618b1ce8a58adeb4c72ef8fc3cf7d5dd73f61395237e5bd64c116a/m42-ic434-orion-nebula-horsehead-nebula-3h-20m-c07d417bfa.jpg": {
       "sha256": "14b345b11c618b1ce8a58adeb4c72ef8fc3cf7d5dd73f61395237e5bd64c116a",
       "bytes": 302063
+    },
+    "gallery/images/14c21dfe1d1f4918a0caa02d502b9d1d791414ce0b98f0b2880e0ae7f14b98c1/films/105/story-film-portrait.mp4": {
+      "sha256": "14c21dfe1d1f4918a0caa02d502b9d1d791414ce0b98f0b2880e0ae7f14b98c1",
+      "bytes": 49113573
     },
     "gallery/images/14c417514be43e8140c0b61d116cc4bab87e0301eb0ad26c9e86301254575474/m42-orion-nebula-148m-56ef6de4f4.jpg": {
       "sha256": "14c417514be43e8140c0b61d116cc4bab87e0301eb0ad26c9e86301254575474",
@@ -790,6 +798,10 @@
       "sha256": "5085f6992cad82130a9c20d74eb95e3deb2213689422e16f3e4fabf430007ad7",
       "bytes": 1852200
     },
+    "gallery/images/5116546ef5a8e146763c4759c4fd9873400866857a11296fc44dc69ef2d58dd0/films/105/story-motion.mp4": {
+      "sha256": "5116546ef5a8e146763c4759c4fd9873400866857a11296fc44dc69ef2d58dd0",
+      "bytes": 1755184
+    },
     "gallery/images/51c51e15b5b801a0a068aaad7630b9eb28d9f0d1a644ddbe07fac21eed892c33/m81-m82-bodes-galaxy-cigar-galaxy-12h-rgb-5h-ha-detail-m81-b9d8fa2e8a.jpg": {
       "sha256": "51c51e15b5b801a0a068aaad7630b9eb28d9f0d1a644ddbe07fac21eed892c33",
       "bytes": 394565
@@ -1234,6 +1246,10 @@
       "sha256": "80deab442014bbace11dc37559adbdf3479e417183570a2412cdcd345d1b0b2e",
       "bytes": 2416737
     },
+    "gallery/images/81d1a8e692a3bbb49ff590b2a2aa0457680e50ae00806ff84f31159186197b20/films/105/story-film.mp4": {
+      "sha256": "81d1a8e692a3bbb49ff590b2a2aa0457680e50ae00806ff84f31159186197b20",
+      "bytes": 59437995
+    },
     "gallery/images/8207d3108e4928341709481d116ff649d73f334595a5cac5e0c4a84e6653d7f4/220pmcnaught-43-mins-4c877c4f92.jpg": {
       "sha256": "8207d3108e4928341709481d116ff649d73f334595a5cac5e0c4a84e6653d7f4",
       "bytes": 51060
@@ -1329,6 +1345,10 @@
     "gallery/images/8a7e9ad49f74a372a775bd14ab7b66a4c1748c56f3b5a4d506c55f2bbea67149/ngc7000-ic5070-sh2-119-north-america-nebula-pelican-nebula-clamshell-neb-e20eae8e11.jpg": {
       "sha256": "8a7e9ad49f74a372a775bd14ab7b66a4c1748c56f3b5a4d506c55f2bbea67149",
       "bytes": 1648958
+    },
+    "gallery/images/8c309b1af6d2b2bf07b4ea67e0b1a3cf88407cebe652033affbb5fb44c2b96c6/films/105/story-pixels.mp4": {
+      "sha256": "8c309b1af6d2b2bf07b4ea67e0b1a3cf88407cebe652033affbb5fb44c2b96c6",
+      "bytes": 20378129
     },
     "gallery/images/8cf16488b492dbf19d888cffdea8d0a984249f67381dac845617e2e17683c1a0/m45-the-pleiades-6h30m-detail-m45-e910dfeaa5.jpg": {
       "sha256": "8cf16488b492dbf19d888cffdea8d0a984249f67381dac845617e2e17683c1a0",
@@ -1493,6 +1513,10 @@
     "gallery/images/a13189139ac1b70a812a20fc651d7472185bee35d45c5002e2380bb1d8c5a296/ngc1333-2h15m-4bbaa959da.jpg": {
       "sha256": "a13189139ac1b70a812a20fc651d7472185bee35d45c5002e2380bb1d8c5a296",
       "bytes": 155350
+    },
+    "gallery/images/a307474c5a0638d8e3bd13f8167b4a6fcf67d052e4565d4a8217dc20cdce073d/films/105/story-glare.mp4": {
+      "sha256": "a307474c5a0638d8e3bd13f8167b4a6fcf67d052e4565d4a8217dc20cdce073d",
+      "bytes": 3534204
     },
     "gallery/images/a352c039be8b14a667f661bd6d97b4a7ac027d467717e2148d6a6947c049c068/ngc-281-pacman-nebula-sho-starless-compare-2012167db3.jpg": {
       "sha256": "a352c039be8b14a667f661bd6d97b4a7ac027d467717e2148d6a6947c049c068",
@@ -1670,6 +1694,10 @@
       "sha256": "b6f767f8c2de09153574038f6b1923922e7fbc99a2866b656cb8a80837adae1a",
       "bytes": 617875
     },
+    "gallery/images/b74fa4830732b1f495d59818a62a7713c4ea0f61653f75168755d4905cceeac4/films/105/story-path-portrait.mp4": {
+      "sha256": "b74fa4830732b1f495d59818a62a7713c4ea0f61653f75168755d4905cceeac4",
+      "bytes": 46319896
+    },
     "gallery/images/b83436c50a889896a39aef6ebb5dcca043237cfe778d66ddcb589e45482f6eb0/ngc2174-monkey-head-nebula-ha-3h-sii-4h-3c84868829.jpg": {
       "sha256": "b83436c50a889896a39aef6ebb5dcca043237cfe778d66ddcb589e45482f6eb0",
       "bytes": 138373
@@ -1693,6 +1721,10 @@
     "gallery/images/b9bf702d2de001e95c49e8223d49ea7b5a443e843c6743a03ecaa277bc3fd222/m100-1h12m-detail-m100-a3c5965549.jpg": {
       "sha256": "b9bf702d2de001e95c49e8223d49ea7b5a443e843c6743a03ecaa277bc3fd222",
       "bytes": 187085
+    },
+    "gallery/images/ba690753f6cf181b9d4d3aac2731a65afbe413944276d5f0331dadbd445d9e17/films/105/story-film-720.mp4": {
+      "sha256": "ba690753f6cf181b9d4d3aac2731a65afbe413944276d5f0331dadbd445d9e17",
+      "bytes": 18938326
     },
     "gallery/images/ba9ed3de4a985966ae1365d6dc6e27d6afdcd2bb4d9afe6f190c792b505a350f/m97-m108-owl-nebula-surfboard-galaxy-8-hours-detail-m97-c14a93e061.jpg": {
       "sha256": "ba9ed3de4a985966ae1365d6dc6e27d6afdcd2bb4d9afe6f190c792b505a350f",
@@ -1729,6 +1761,10 @@
     "gallery/images/bd40ff7f98076fb4ee751d97072eb2c589a0ca5664584ceef4b9d6d916429ee6/m45-pleiades-6-hours-detail-m45-00ba1f7454.jpg": {
       "sha256": "bd40ff7f98076fb4ee751d97072eb2c589a0ca5664584ceef4b9d6d916429ee6",
       "bytes": 734398
+    },
+    "gallery/images/bd56ead9d773eeceae93f419c1c8680141cbe1fa173734a28cc32ce72dcf9d0b/films/105/story-glare-portrait.mp4": {
+      "sha256": "bd56ead9d773eeceae93f419c1c8680141cbe1fa173734a28cc32ce72dcf9d0b",
+      "bytes": 3409937
     },
     "gallery/images/bd8ab80b467ab28db45d6deec04367171b91cf34826daa54b523b965dfd51141/m65-m66-leos-triplet-4h15m-detail-m66-5143d1c6cb.jpg": {
       "sha256": "bd8ab80b467ab28db45d6deec04367171b91cf34826daa54b523b965dfd51141",
@@ -2006,6 +2042,10 @@
       "sha256": "d37c2cd3d4e5afc19fa040be9bcb785f993a03c363fec857874aca8ef436ea75",
       "bytes": 552037
     },
+    "gallery/images/d3ea08edcfa2c7c14cace648c07bc86a91109e716710dce45e0f5273508e884e/films/105/story-pixels-portrait.mp4": {
+      "sha256": "d3ea08edcfa2c7c14cace648c07bc86a91109e716710dce45e0f5273508e884e",
+      "bytes": 33083284
+    },
     "gallery/images/d4b97962a7bef253f35d39d46beaa559dc1d35ffa8ac3fc12faf01b4aa8e16d5/m8-m20-m21-ngc6559-lagoon-nebula-trifid-nebula-webbs-cross-loreta-nebula-19d17a9f93.jpg": {
       "sha256": "d4b97962a7bef253f35d39d46beaa559dc1d35ffa8ac3fc12faf01b4aa8e16d5",
       "bytes": 962035
@@ -2025,6 +2065,10 @@
     "gallery/images/d5f198a4e6e24cebf763c654d56bdb11cd715a75670aedccee19c75a24cadabe/ic1805-ic1848-heart-nebula-soul-nebula-3h-ha-3h-sii-compare-sv220sii-cea5e35bbd.jpg": {
       "sha256": "d5f198a4e6e24cebf763c654d56bdb11cd715a75670aedccee19c75a24cadabe",
       "bytes": 322218
+    },
+    "gallery/images/d79a688f793c527a9ed3336e45bb27df371fdc9e0ab5e81539bedd4eb81d498d/films/105/story-path.mp4": {
+      "sha256": "d79a688f793c527a9ed3336e45bb27df371fdc9e0ab5e81539bedd4eb81d498d",
+      "bytes": 20585145
     },
     "gallery/images/d924b1a5ca9b082c0dd253314d52feb6708730a66e601dc2ea649946d487b7ec/m31-andromeda-galaxy-18h-rgb-5hha-detail-m31-6a2076bd85.jpg": {
       "sha256": "d924b1a5ca9b082c0dd253314d52feb6708730a66e601dc2ea649946d487b7ec",
